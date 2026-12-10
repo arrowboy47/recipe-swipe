@@ -4,3 +4,7 @@ __pycache__/
 .env.*
 !.env.example
 staging/
+
+# Local agent notes
+/AGENTS.md
+/CLAUDE.md
